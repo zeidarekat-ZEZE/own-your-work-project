@@ -1,0 +1,3385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Four worker-owned employers for STEM and health majors. USD Madrid Alternative Career Fair, Group 5.">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Own Your Work</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a vertical scrolly deck. A sticky chapter bar sits over full-width slide bands;
+   each band carries one idea and one thing to tap. Gold marks worker ownership and nothing else. */
+:root{
+  --paper:#F3F6FA; --surface:#FFFFFF; --tint:#E3EDF8;
+  --ink:#0B2A4A; --ink-2:#4A6079; --line:#CCD9E8;
+  --blue:#155FC0;
+  --gold:#F2B01E; --gold-soft:#FFF1CC; --gold-ink:#5F4200; --on-gold:#0B2A4A;
+  --band:#0B2A4A; --band-2:#12385F; --band-fg:#F3F6FA; --band-muted:#B7C8DB; --band-line:#2B4D72;
+  --band-good:#6BDCA6; --band-bad:#FF9A87;
+  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#071A2E; --surface:#0E2640; --tint:#0A2037;
+    --ink:#EAF1F8; --ink-2:#A3B7CD; --line:#23405F;
+    --blue:#7DB8FF;
+    --gold:#F6C24A; --gold-soft:#3A2E0C; --gold-ink:#F6C24A; --on-gold:#0B2A4A;
+    --band:#04101D; --band-2:#0B2036; --band-fg:#EAF1F8; --band-muted:#9DB2C9; --band-line:#1D3855;
+    --band-good:#6BDCA6; --band-bad:#FF9A87;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#071A2E; --surface:#0E2640; --tint:#0A2037;
+  --ink:#EAF1F8; --ink-2:#A3B7CD; --line:#23405F;
+  --blue:#7DB8FF;
+  --gold:#F6C24A; --gold-soft:#3A2E0C; --gold-ink:#F6C24A; --on-gold:#0B2A4A;
+  --band:#04101D; --band-2:#0B2036; --band-fg:#EAF1F8; --band-muted:#9DB2C9; --band-line:#1D3855;
+  --band-good:#6BDCA6; --band-bad:#FF9A87;
+  color-scheme:dark;
+}
+
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 68px)}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--band)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.04;letter-spacing:-.012em}
+h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700}
+p,ul,ol,dl,dd{margin:0}
+a{color:var(--blue);text-underline-offset:.15em}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(2.75rem,6vw,4.75rem)}
+.band--tint{background:var(--tint)}
+.band--dark{background:var(--band);color:var(--band-fg)}
+.eyebrow{font:500 .75rem/1.35 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2)}
+.band--dark .eyebrow{color:var(--band-muted)}
+.lede{font-size:1.15rem;color:var(--ink-2);max-width:62ch}
+.band--dark .lede{color:var(--band-muted)}
+.head{display:grid;gap:.85rem;margin-bottom:2rem}
+.note{font-size:.88rem;color:var(--ink-2);max-width:70ch}
+.band--dark .note{color:var(--band-muted)}
+.hero .eyebrow,.hero .lede,.poll .eyebrow,.poll .note{color:var(--band-muted)}
+
+/* buttons and chips */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1.15rem;border-radius:10px;font:600 1rem/1.2 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn--gold{background:var(--gold);color:var(--on-gold)}
+.btn--ghost{border-color:var(--band-line);color:var(--band-fg);background:transparent}
+.btn--line{border-color:var(--line);color:var(--ink);background:var(--surface)}
+.btn--ink{background:var(--ink);color:var(--paper)}
+.chip{padding:.5rem .9rem;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:600 .92rem/1.2 var(--body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* sticky chapter bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--band);color:var(--band-fg);border-bottom:1px solid var(--band-line)}
+.bar .wrap{display:flex;align-items:center;gap:.75rem;min-height:56px}
+.brand{display:flex;align-items:center;gap:.5rem;font:700 1.05rem/1 var(--display);color:var(--band-fg);text-decoration:none;white-space:nowrap;flex:none}
+.brand svg{width:26px;height:26px;flex:none}
+.chapters{display:flex;gap:.2rem;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none;padding-block:.5rem}
+.chapters::-webkit-scrollbar{display:none}
+.chapters a{flex:none;padding:.42rem .7rem;border-radius:999px;color:var(--band-muted);text-decoration:none;font-size:.9rem;font-weight:600}
+.chapters a:first-child{margin-left:auto}
+.chapters a[aria-current="true"]{background:var(--gold);color:var(--on-gold)}
+.stepper{display:none;gap:.3rem;flex:none}
+.stepper button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--band-line);background:transparent;color:var(--band-fg);cursor:pointer;font-size:1.05rem;line-height:1}
+@media (min-width:860px){.stepper{display:flex}}
+.progress{height:3px;background:var(--gold);width:100%;transform-origin:0 50%;transform:scaleX(0)}
+
+/* hero with the three questions */
+.hero{background:var(--band);color:var(--band-fg);padding-block:clamp(2.25rem,5vw,4rem) clamp(2.75rem,6vw,4.5rem)}
+.hero-grid{display:grid;gap:2.25rem;align-items:center}
+@media (min-width:940px){.hero-grid{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:3rem}}
+.hero-copy{display:grid;gap:1.25rem}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;letter-spacing:-.028em;line-height:.96}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lede{font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.ballot{background:var(--surface);color:var(--ink);border-radius:18px;padding:1.25rem;display:grid;gap:1rem;box-shadow:0 22px 44px -22px rgba(0,0,0,.55)}
+.ballot h2{font-size:1.4rem}
+.ballot-intro{display:grid;gap:.35rem}
+.ballot-intro p{font-size:.95rem;color:var(--ink-2)}
+.seg{display:flex;flex-wrap:wrap;gap:.4rem}
+.q{display:grid;gap:.55rem;padding-top:.95rem;border-top:1px solid var(--line)}
+.q-label{font:700 1.12rem/1.2 var(--display)}
+.q-answers{display:grid;gap:.5rem}
+@media (min-width:520px){.q-answers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ans{padding:.7rem .8rem;border-radius:10px;font-size:.95rem;line-height:1.35;display:grid;gap:.25rem;align-content:start}
+.ans small{font:500 .68rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.ans--conv{background:var(--tint);color:var(--ink-2)}
+.ans--coop{background:var(--gold-soft);color:var(--gold-ink);font-weight:600}
+
+/* students */
+.voices-grid{display:grid;gap:2rem}
+@media (min-width:900px){.voices-grid{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:3rem}}
+.snapshot{display:grid;gap:1rem;align-content:start}
+.bignum{font:800 clamp(4rem,12vw,6.6rem)/.9 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.bignum span{font-size:.36em;color:var(--ink-2);font-weight:600;letter-spacing:0}
+.wants{display:grid;gap:.45rem;padding:0;list-style:none;font-size:.98rem}
+.wants li{padding-left:1.5rem;position:relative}
+.wants li::before{content:"";position:absolute;left:0;top:.5em;width:.7rem;height:.7rem;border-radius:3px;background:var(--gold)}
+.pairs{display:grid;gap:.7rem;list-style:none;padding:0}
+.pair{display:grid;gap:.45rem;padding:1rem 1.1rem;background:var(--surface);border-radius:14px;border:1px solid var(--line)}
+@media (min-width:640px){.pair{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:1.25rem}}
+.pair > div{display:grid;gap:.25rem;align-content:start;min-width:0}
+.pair .said{font:600 1.05rem/1.3 var(--display)}
+.pair .reply{font-size:.97rem}
+.pair .reply b{color:var(--gold-ink)}
+
+.poll{margin-top:2.25rem;background:var(--band);color:var(--band-fg);border-radius:20px;padding:clamp(1.25rem,3vw,2rem);display:grid;gap:1.25rem}
+.poll-head{display:grid;gap:.4rem}
+.poll h3{font-size:clamp(1.4rem,3vw,1.9rem)}
+.poll-options{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.opt{text-align:left;padding:.9rem 1rem;border-radius:12px;border:2px solid var(--band-line);background:var(--band-2);color:var(--band-fg);font:600 1rem/1.25 var(--body);cursor:pointer}
+.opt[aria-pressed="true"]{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
+.poll-body{display:grid;gap:1.25rem}
+@media (min-width:820px){.poll-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:start}}
+.match{background:var(--band-2);border:1px solid var(--band-line);border-radius:14px;padding:1rem 1.1rem;display:grid;gap:.6rem;align-content:start}
+.match .match-name{font:700 1.35rem/1.15 var(--display);color:var(--gold)}
+.match p{font-size:.98rem;color:var(--band-fg)}
+.match .row{display:flex;flex-wrap:wrap;gap:.6rem}
+.tally{display:grid;gap:.55rem;list-style:none;padding:0}
+.tally li{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr) 2ch;gap:.6rem;align-items:center;font-size:.9rem}
+.tally .t-track{height:12px;border-radius:3px;background:var(--band-2);overflow:hidden}
+.tally .t-fill{height:100%;background:var(--gold);border-radius:3px;width:0}
+.tally .t-n{font:500 .9rem var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+
+/* employers */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.75rem}
+.filter-status{font-size:.95rem;color:var(--ink-2);margin-bottom:1.5rem;min-height:1.5em}
+.orgs{display:grid;gap:1.25rem}
+@media (min-width:820px){.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.org{background:var(--surface);border-radius:18px;padding:1.4rem;display:flex;flex-direction:column;gap:1rem;border:1.5px solid var(--line);min-width:0;transition:opacity .2s,border-color .2s,box-shadow .2s}
+.org.is-dim{opacity:.42}
+.org.is-match{border-color:var(--gold);box-shadow:0 0 0 4px var(--gold-soft)}
+.org header{display:grid;gap:.3rem}
+.org h3{font-size:1.55rem}
+.org .place{font-size:.95rem;color:var(--ink-2)}
+.org .pitch{font-size:1rem}
+.facts{display:grid;gap:.6rem}
+.facts div{display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:.75rem;font-size:.95rem;line-height:1.4}
+.facts dt{font:500 .7rem/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.org details{border-top:1px solid var(--line);padding-top:.7rem}
+.org summary{cursor:pointer;font-weight:600;font-size:.98rem}
+.org details p{font-size:.95rem;margin-top:.5rem;color:var(--ink-2)}
+.org .apply{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem}
+
+/* pay gap */
+.pay-grid{display:grid;gap:2rem}
+@media (min-width:900px){.pay-grid{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:3rem;align-items:start}}
+.pay-control{display:grid;gap:.6rem;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem}
+.pay-control label{font-weight:600}
+.pay-control output{font:800 2.4rem/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pay-control input[type="range"]{width:100%;accent-color:var(--gold)}
+.payrows{display:grid;gap:1rem;list-style:none;padding:0}
+.payrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .9rem;align-items:baseline}
+.payrow .name{font-weight:600;min-width:0}
+.payrow .ratio{font:500 .95rem var(--mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.payrow .track{grid-column:1/-1;height:20px;background:var(--tint);border-radius:4px;overflow:hidden}
+.payrow .fill{display:block;height:100%;width:calc(var(--v) / 281 * 100%);min-width:3px;background:var(--gold);border-radius:4px}
+.payrow--corp .fill{background:var(--ink)}
+.payrow .top{grid-column:1/-1;font:500 .88rem var(--mono);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.payrow .top b{color:var(--ink);font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.legend i{width:.8rem;height:.8rem;border-radius:3px;background:var(--gold);display:inline-block}
+.legend i.corp{background:var(--ink)}
+
+/* quiz */
+.quiz-top{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;margin-bottom:1.25rem}
+.score{font:500 .95rem var(--mono);font-variant-numeric:tabular-nums;color:var(--band-muted)}
+.score b{color:var(--gold);font-weight:500}
+.quiz-list{display:grid;gap:1rem;list-style:none;padding:0}
+@media (min-width:820px){.quiz-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.qz{background:var(--band-2);border:1.5px solid var(--band-line);border-radius:16px;padding:1.15rem;display:grid;gap:.85rem;align-content:start;min-width:0}
+.qz .statement{font:600 1.18rem/1.3 var(--display)}
+.qz-btns{display:flex;gap:.6rem}
+.qz-btns button{flex:1;padding:.7rem;border-radius:10px;border:2px solid var(--band-line);background:transparent;color:var(--band-fg);font:700 1rem/1.2 var(--body);cursor:pointer}
+.qz-btns button:disabled{cursor:default;opacity:.55}
+.qz-btns button.is-answer{border-color:var(--band-good);color:var(--band-good);opacity:1}
+.qz-btns button.is-wrong{border-color:var(--band-bad);color:var(--band-bad);opacity:1}
+.qz .fb{font-size:.96rem;color:var(--band-fg)}
+.qz .fb b{color:var(--band-good)}
+.qz.is-missed .fb b{color:var(--band-bad)}
+.quiz-end{margin-top:1.25rem;background:var(--gold);color:var(--on-gold);border-radius:16px;padding:1.15rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;justify-content:space-between}
+.quiz-end p{font:700 1.2rem/1.25 var(--display);min-width:0}
+.quiz-end .btn{background:var(--on-gold);color:#F3F6FA}
+
+/* trade-offs */
+.places{display:grid;gap:1rem;margin-bottom:2.25rem}
+@media (min-width:760px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.place-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.25rem;display:grid;gap:.9rem;align-content:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1rem}
+.stat{display:grid;gap:.15rem;min-width:0}
+.stat b{font:800 clamp(1.5rem,4vw,2rem)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:var(--ink-2);line-height:1.35}
+.sides{display:grid;gap:1.5rem}
+@media (min-width:820px){.sides{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem}}
+.side{display:grid;gap:.9rem;align-content:start}
+.side ul{display:grid;gap:.8rem;list-style:none;padding:0}
+.side li{padding-left:1.75rem;position:relative;font-size:.98rem}
+.side li b{display:block}
+.side--gain li::before{content:"";position:absolute;left:0;top:.3em;width:1rem;height:1rem;border-radius:4px;background:var(--gold)}
+.side--cost li::before{content:"";position:absolute;left:0;top:.3em;width:1rem;height:1rem;border-radius:4px;border:2px solid var(--ink-2);box-sizing:border-box}
+.verdict{margin-top:2rem;background:var(--gold-soft);color:var(--gold-ink);border-radius:16px;padding:1.2rem 1.3rem;display:grid;gap:.4rem}
+.verdict b{font:700 1.15rem/1.2 var(--display)}
+
+/* ideas */
+.ideas{display:grid;gap:.6rem;max-width:860px}
+.ideas details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.ideas summary{cursor:pointer;font:700 1.08rem/1.3 var(--display)}
+.ideas p{margin-top:.55rem;font-size:.98rem;color:var(--ink-2);max-width:68ch}
+
+/* start */
+.start-grid{display:grid;gap:2rem}
+@media (min-width:900px){.start-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:3rem;align-items:start}}
+.steps{display:grid;gap:.75rem;list-style:none;padding:0}
+.step{background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:1rem 1.1rem;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2rem .9rem}
+.step input{width:1.35rem;height:1.35rem;margin:.2rem 0 0;accent-color:var(--gold)}
+.step label{font:700 1.12rem/1.3 var(--display);cursor:pointer}
+.step .step-body{grid-column:2;display:grid;gap:.6rem;font-size:.97rem;color:var(--ink-2)}
+.step .links{display:flex;flex-wrap:wrap;gap:.5rem}
+.step .links a{font-weight:600}
+.step.is-done{border-color:var(--gold)}
+.share{background:var(--band);color:var(--band-fg);border-radius:18px;padding:1.3rem;display:grid;gap:.9rem;justify-items:start}
+.share h3{font-size:1.35rem}
+.share p{font-size:.95rem;color:var(--band-muted)}
+.qr{background:#FFFFFF;border-radius:12px;padding:10px;width:min(100%,220px)}
+.qr svg{display:block;width:100%;height:auto}
+.share-url{font:500 .85rem/1.4 var(--mono);word-break:break-all;color:var(--band-fg);user-select:all}
+
+/* footer */
+.foot{background:var(--band);color:var(--band-muted);padding-block:2.5rem;font-size:.9rem}
+.foot .wrap{display:grid;gap:1.75rem}
+@media (min-width:820px){.foot .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:3rem}}
+.foot h3{color:var(--band-fg);font-size:1.05rem;margin-bottom:.5rem}
+.foot a{color:var(--band-fg)}
+.foot ul{display:grid;gap:.35rem;padding-left:1.1rem}
+.foot .who{display:grid;gap:.6rem;align-content:start}
+.booth{display:grid;gap:.5rem;padding-top:.9rem;border-top:1px solid var(--band-line)}
+.booth button{justify-self:start;padding:.4rem .8rem;border-radius:8px;border:1.5px solid var(--band-line);background:transparent;color:var(--band-fg);cursor:pointer;font-size:.85rem}
+</style>
+
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#three-questions" data-jump="three-questions">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.6l3.2 3.2L17 8.9" fill="none" stroke="#F2B01E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Own Your Work
+    </a>
+    <nav class="chapters" aria-label="Sections">
+      <a href="#three-questions" data-jump="three-questions">Questions</a>
+      <a href="#voices" data-jump="voices">Students</a>
+      <a href="#employers" data-jump="employers">Employers</a>
+      <a href="#pay" data-jump="pay">Pay gap</a>
+      <a href="#quiz" data-jump="quiz">Quiz</a>
+      <a href="#tradeoffs" data-jump="tradeoffs">Trade-offs</a>
+      <a href="#start" data-jump="start">Start</a>
+    </nav>
+    <div class="stepper" role="group" aria-label="Step through sections">
+      <button type="button" id="prev-sec" aria-label="Previous section">&#8249;</button>
+      <button type="button" id="next-sec" aria-label="Next section">&#8250;</button>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main>
+
+<section class="hero" id="three-questions" data-chapter="three-questions">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">USD Madrid Alternative Career Fair &middot; STEM &amp; Health</p>
+      <h1>What if you <em>owned</em> the place you work?</h1>
+      <p class="lede">Worker cooperatives are companies owned and run by the people who work in them. We found four that hire in engineering, solar energy, tech and healthcare.</p>
+      <div class="cta">
+        <a class="btn btn--gold" href="#employers" data-jump="employers">Meet the four employers</a>
+        <a class="btn btn--ghost" href="#quiz" data-jump="quiz">Take the one-minute quiz</a>
+      </div>
+    </div>
+
+    <div class="ballot" aria-labelledby="ballot-title">
+      <div class="ballot-intro">
+        <h2 id="ballot-title">Ask any employer three questions</h2>
+        <p>Pick a co-op to compare its answers with a conventional company.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Choose a cooperative">
+        <button type="button" class="chip" data-org="isthmus" aria-pressed="true">Isthmus</button>
+        <button type="button" class="chip" data-org="namaste" aria-pressed="false">Namaste Solar</button>
+        <button type="button" class="chip" data-org="palante" aria-pressed="false">Palante Tech</button>
+        <button type="button" class="chip" data-org="chca" aria-pressed="false">CHCA</button>
+      </div>
+      <div class="q">
+        <p class="q-label">Who owns it?</p>
+        <div class="q-answers">
+          <div class="ans ans--conv"><small>Conventional company</small>Shareholders, by capital invested</div>
+          <div class="ans ans--coop"><small data-coop-name>Isthmus Engineering</small><span id="ans-own">Its workers</span></div>
+        </div>
+      </div>
+      <div class="q">
+        <p class="q-label">Who decides?</p>
+        <div class="q-answers">
+          <div class="ans ans--conv"><small>Conventional company</small>One share, one vote</div>
+          <div class="ans ans--coop"><small data-coop-name>Isthmus Engineering</small><span id="ans-decide">Worker-members, under the cooperative principles</span></div>
+        </div>
+      </div>
+      <div class="q">
+        <p class="q-label">Where does the surplus go?</p>
+        <div class="q-answers">
+          <div class="ans ans--conv"><small>Conventional company</small>Dividends to shareholders</div>
+          <div class="ans ans--coop"><small data-coop-name>Isthmus Engineering</small><span id="ans-surplus">Back to worker-owners and the business</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="voices" data-chapter="voices">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">What students told us</p>
+      <h2>We asked STEM students what they want from work</h2>
+      <p class="lede">Seven USD Madrid STEM students answered our survey. Their answers decided which employers we went looking for.</p>
+    </div>
+    <div class="voices-grid">
+      <div class="snapshot">
+        <p class="bignum">7.14<span> / 10</span></p>
+        <p>Average confidence in landing a job after graduation (n&nbsp;=&nbsp;7). Seven students is a snapshot, not a campus-wide statistic.</p>
+        <ul class="wants">
+          <li>A realistic balance between work and personal life came first.</li>
+          <li>They want work that makes a positive difference, especially in medicine.</li>
+          <li>High pay, a lively workplace and hands-on work all matter.</li>
+          <li>Most see AI as a tool to learn, though computer science feels more exposed.</li>
+        </ul>
+      </div>
+      <ul class="pairs">
+        <li class="pair">
+          <div><p class="eyebrow">Students told us</p><p class="said">We want a good work environment, a realistic balance and to be well compensated.</p></div>
+          <div><p class="eyebrow">A co-op's answer</p><p class="reply"><b>Isthmus Engineering.</b> The people who design and build the machines own the company, so the rewards go to them and not to outside stockholders.</p></div>
+        </li>
+        <li class="pair">
+          <div><p class="eyebrow">Students told us</p><p class="said">We want a career that helps society, pays well and is hands-on.</p></div>
+          <div><p class="eyebrow">A co-op's answer</p><p class="reply"><b>Namaste Solar.</b> Clean energy work, paid training in the field, and top pay capped at six times the lowest.</p></div>
+        </li>
+        <li class="pair">
+          <div><p class="eyebrow">Students told us</p><p class="said">Computer science faces the biggest threat from AI.</p></div>
+          <div><p class="eyebrow">A co-op's answer</p><p class="reply"><b>Palante Tech.</b> The worker-owners decide which tools, including AI, the company adopts.</p></div>
+        </li>
+        <li class="pair">
+          <div><p class="eyebrow">Students told us</p><p class="said">USD has few internship pipelines for STEM majors.</p></div>
+          <div><p class="eyebrow">A co-op's answer</p><p class="reply"><b>The USFWC job board.</b> The U.S. Federation of Worker Cooperatives lists open roles that few students know about. Palante hires there.</p></div>
+        </li>
+        <li class="pair">
+          <div><p class="eyebrow">Students told us</p><p class="said">We want real-world, day-in-the-life experience on the way to medicine.</p></div>
+          <div><p class="eyebrow">A co-op's answer</p><p class="reply"><b>Cooperative Home Care Associates.</b> Free training and hands-on patient care, which can help when you apply to medical or graduate school.</p></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="poll" aria-labelledby="poll-title">
+      <div class="poll-head">
+        <p class="eyebrow">Booth poll</p>
+        <h3 id="poll-title">What matters most in your first job?</h3>
+        <p class="note">Tap one. We'll match you with an employer and add your vote to this device's tally.</p>
+      </div>
+      <div class="poll-options" role="group" aria-label="Poll options">
+        <button type="button" class="opt" data-key="balance" aria-pressed="false">Work-life balance</button>
+        <button type="button" class="opt" data-key="impact" aria-pressed="false">Making a difference</button>
+        <button type="button" class="opt" data-key="pay" aria-pressed="false">Fair pay</button>
+        <button type="button" class="opt" data-key="hands" aria-pressed="false">Hands-on work</button>
+        <button type="button" class="opt" data-key="ai" aria-pressed="false">A say over AI at work</button>
+      </div>
+      <div class="poll-body">
+        <div class="match" id="match" aria-live="polite">
+          <p class="eyebrow">Your match</p>
+          <p class="match-name" id="match-name">Pick an answer above</p>
+          <p id="match-why">Each answer points to the employer that fits it best.</p>
+          <div class="row" id="match-actions" hidden>
+            <a class="btn btn--gold" id="match-link" href="#employers">See this employer</a>
+            <button type="button" class="btn btn--ghost" id="vote-again">Next visitor</button>
+          </div>
+        </div>
+        <div>
+          <ul class="tally" id="tally" aria-label="Poll tally on this device"></ul>
+          <p class="note" id="tally-note" style="margin-top:.75rem">Votes are counted on this device only. Vote on our booth laptop to join the fair tally.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" id="employers" data-chapter="employers">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">U.S. Alternative Opportunities Matrix</p>
+      <h2>Four worker-owned employers in your field</h2>
+      <p class="lede">Each one passed four checks: the workers really own it, the work fits STEM or health majors, new graduates have a way in, and there is a clear place to apply. Facts checked in November 2026.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by major">
+      <button type="button" class="chip" data-major="all" aria-pressed="true">All majors</button>
+      <button type="button" class="chip" data-major="eng" aria-pressed="false">Mechanical &amp; Electrical Engineering</button>
+      <button type="button" class="chip" data-major="earth" aria-pressed="false">Earth &amp; Ocean Sciences</button>
+      <button type="button" class="chip" data-major="health" aria-pressed="false">Biology &amp; Neuroscience</button>
+      <button type="button" class="chip" data-major="tech" aria-pressed="false">Tech &amp; IT</button>
+    </div>
+    <p class="filter-status" id="filter-status" aria-live="polite">Showing all four. Pick your major to see the best fit.</p>
+
+    <div class="orgs">
+      <article class="org" id="org-isthmus" data-majors="eng" data-short="Isthmus">
+        <header>
+          <p class="eyebrow">Custom automation engineering</p>
+          <h3>Isthmus Engineering &amp; Manufacturing</h3>
+          <p class="place">Madison, Wisconsin</p>
+        </header>
+        <p class="pitch">Designs and builds custom automation equipment. Its motto: &ldquo;More Than Employee Owned: Employee Operated.&rdquo;</p>
+        <dl class="facts">
+          <div><dt>Ownership</dt><dd>Worker cooperative since 1983</dd></div>
+          <div><dt>Start as</dt><dd>Automation controls engineer (open when we checked), engineer, technician or administrative staff</dd></div>
+          <div><dt>Best fit</dt><dd>Mechanical and Electrical Engineering</dd></div>
+        </dl>
+        <details>
+          <summary>How ownership works</summary>
+          <p>Isthmus follows the seven cooperative principles, including democratic member control and members' economic participation. It belongs to the U.S. Federation of Worker Cooperatives, the National Cooperative Business Association and Madison Worker Cooperatives.</p>
+        </details>
+        <details>
+          <summary>Why it fits what students told us</summary>
+          <p>Students asked for a good work environment, a realistic balance and good pay. Here the rewards for good work go to the people who did it. The owners also decide together whether and how new technology is used, so it is less likely to be brought in only to cut jobs.</p>
+        </details>
+        <div class="apply">
+          <a class="btn btn--ink" href="https://isthmuseng.com/careers/" target="_blank" rel="noopener">Apply at isthmuseng.com/careers</a>
+        </div>
+      </article>
+
+      <article class="org" id="org-namaste" data-majors="eng earth" data-short="Namaste Solar">
+        <header>
+          <p class="eyebrow">Solar and renewable energy</p>
+          <h3>Namaste Solar</h3>
+          <p class="place">Boulder and Denver, Colorado</p>
+        </header>
+        <p class="pitch">Designs and installs solar energy systems for homes and businesses. A certified B Corp with more than 200 workers.</p>
+        <dl class="facts">
+          <div><dt>Ownership</dt><dd>Founded in 2005, a cooperative since 2011</dd></div>
+          <div><dt>Start as</dt><dd>Installer with paid training, electrician apprentice with tuition covered, solar designer or project manager</dd></div>
+          <div><dt>Best fit</dt><dd>Engineering, Earth and Ocean Sciences</dd></div>
+        </dl>
+        <details>
+          <summary>How ownership works</summary>
+          <p>One person, one vote. New employees spend a year as candidates, then buy in for $5,000, with a zero-interest loan available. Top pay is capped at six times the lowest pay, and profits are shared based on hours worked.</p>
+        </details>
+        <details>
+          <summary>Why it fits what students told us</summary>
+          <p>Students want to help society, earn good money and work hands-on. Namaste offers all three: a growing clean energy industry, a capped pay gap and training in the field. New installers complete a one-week safety and education program before joining a training crew.</p>
+        </details>
+        <div class="apply">
+          <a class="btn btn--ink" href="https://www.namastesolar.com/about-us/careers-culture/" target="_blank" rel="noopener">Careers at namastesolar.com</a>
+        </div>
+      </article>
+
+      <article class="org" id="org-palante" data-majors="tech" data-short="Palante Tech">
+        <header>
+          <p class="eyebrow">IT and web consulting for nonprofits</p>
+          <h3>Palante Technology Cooperative</h3>
+          <p class="place">Brooklyn, New York, and remote</p>
+        </header>
+        <p class="pitch">Web development, databases, IT support and digital security for nonprofits, social justice groups and community groups.</p>
+        <dl class="facts">
+          <div><dt>Ownership</dt><dd>Worker cooperative since 2010</dd></div>
+          <div><dt>Start as</dt><dd>Tech support or IT worker at $36.50 to $40 per hour, remote or on-site in New York</dd></div>
+          <div><dt>Best fit</dt><dd>Tech and IT</dd></div>
+        </dl>
+        <details>
+          <summary>How ownership works</summary>
+          <p>Everyone earns the same hourly rate, whatever their position. New hires follow an onboarding program with check-ins at months 1 and 3. After 9 to 12 months they can become worker-owners and share in the profits.</p>
+        </details>
+        <details>
+          <summary>Why it fits what students told us</summary>
+          <p>Students said computer science faces the biggest threat from AI. At Palante the worker-owners decide which tools to adopt. Its listings also show a path from tier-1 to tier-3 help desk work.</p>
+        </details>
+        <div class="apply">
+          <a class="btn btn--ink" href="https://palantetech.coop" target="_blank" rel="noopener">palantetech.coop</a>
+          <a class="btn btn--line" href="https://www.usworker.coop/jobs/" target="_blank" rel="noopener">USFWC job board</a>
+        </div>
+      </article>
+
+      <article class="org" id="org-chca" data-majors="health" data-short="CHCA">
+        <header>
+          <p class="eyebrow">Home healthcare</p>
+          <h3>Cooperative Home Care Associates</h3>
+          <p class="place">The Bronx, New York City</p>
+        </header>
+        <p class="pitch">A worker-owned home care agency and certified B Corp. With more than 1,600 workers, it is one of the largest private employers in the South Bronx.</p>
+        <dl class="facts">
+          <div><dt>Ownership</dt><dd>Every employee can buy an equal ownership share</dd></div>
+          <div><dt>Start as</dt><dd>Home health aide at $19.85 per hour after free training, or administrative, compliance and recruitment staff</dd></div>
+          <div><dt>Best fit</dt><dd>Biology and Neuroscience, pre-health</dd></div>
+        </dl>
+        <details>
+          <summary>How ownership works</summary>
+          <p>Owners share in the profits and have a say in major decisions. The training lasts about 3 to 4 weeks, runs in English and Spanish, and needs no prior experience.</p>
+        </details>
+        <details>
+          <summary>Why it fits what students told us</summary>
+          <p>Many respondents are headed for pre-health and medicine and want real-world experience. Working at CHCA means hands-on patient care, which can be valuable when applying to medical or graduate school.</p>
+        </details>
+        <div class="apply">
+          <a class="btn btn--ink" href="https://chcany.org/careers/" target="_blank" rel="noopener">Apply at chcany.org/careers</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pay" data-chapter="pay">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Pay gaps</p>
+      <h2>How far apart are the top and the bottom?</h2>
+      <p class="lede">Set the lowest pay. Each bar shows the highest pay that group's ratio allows, drawn to scale.</p>
+    </div>
+    <div class="pay-grid">
+      <div class="pay-control">
+        <label for="base-pay">If the lowest-paid person earns</label>
+        <output id="base-out" for="base-pay">$40,000</output>
+        <input type="range" id="base-pay" min="20000" max="100000" step="1000" value="40000">
+        <p class="note">a year, then the top earner could make the amounts shown.</p>
+      </div>
+      <div>
+        <div class="legend"><span><i></i>Worker-owned</span><span><i class="corp"></i>Large conventional companies</span></div>
+        <ol class="payrows" id="payrows">
+          <li class="payrow" style="--v:1" data-v="1"><span class="name">Palante Tech</span><span class="ratio">1 to 1</span><span class="track"><span class="fill"></span></span><span class="top">Top pay <b>$40,000</b></span></li>
+          <li class="payrow" style="--v:1.44" data-v="1.44"><span class="name">U.S. worker co-ops, 2024 median</span><span class="ratio">1.44 to 1</span><span class="track"><span class="fill"></span></span><span class="top">Top pay <b>$57,600</b></span></li>
+          <li class="payrow" style="--v:1.68" data-v="1.68"><span class="name">Spain's solidarity economy, 2023</span><span class="ratio">1.68 to 1</span><span class="track"><span class="fill"></span></span><span class="top">Top pay <b>$67,200</b></span></li>
+          <li class="payrow" style="--v:6" data-v="6"><span class="name">Namaste Solar, maximum allowed</span><span class="ratio">6 to 1</span><span class="track"><span class="fill"></span></span><span class="top">Top pay <b>$240,000</b></span></li>
+          <li class="payrow payrow--corp" style="--v:129" data-v="129"><span class="name">Spain's IBEX 35 companies</span><span class="ratio">129 to 1</span><span class="track"><span class="fill"></span></span><span class="top">Top pay <b>$5,160,000</b></span></li>
+          <li class="payrow payrow--corp" style="--v:281" data-v="281"><span class="name">U.S. CEO to worker, 2024</span><span class="ratio">281 to 1</span><span class="track"><span class="fill"></span></span><span class="top">Top pay <b>$11,240,000</b></span></li>
+        </ol>
+        <p class="note" style="margin-top:1.1rem">The dollar amounts are illustrations: each one multiplies the pay you set by that group's ratio. Palante pays one hourly rate to everyone. Namaste's figure is its cap, not its actual gap. The U.S. figure compares CEO pay with a typical worker's pay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--dark" id="quiz" data-chapter="quiz">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Quick quiz</p>
+      <h2>Myth or fact?</h2>
+      <p class="lede">Six statements about worker co-ops. It takes about a minute.</p>
+    </div>
+    <div class="quiz-top">
+      <p class="score" id="score" aria-live="polite">Score <b>0</b> of 6 &middot; 0 answered</p>
+    </div>
+    <ol class="quiz-list" id="quiz-list">
+      <li class="qz" data-answer="myth">
+        <p class="statement">Worker co-ops only exist in farming and grocery stores.</p>
+        <div class="qz-btns"><button type="button" data-pick="myth">Myth</button><button type="button" data-pick="fact">Fact</button></div>
+        <p class="fb" hidden><b></b> Our four employers work in automation engineering, solar energy, IT and home healthcare.</p>
+      </li>
+      <li class="qz" data-answer="myth">
+        <p class="statement">In a worker co-op, whoever invests the most money gets the most votes.</p>
+        <div class="qz-btns"><button type="button" data-pick="myth">Myth</button><button type="button" data-pick="fact">Fact</button></div>
+        <p class="fb" hidden><b></b> At Namaste Solar it is one person, one vote. A conventional company runs on one share, one vote.</p>
+      </li>
+      <li class="qz" data-answer="myth">
+        <p class="statement">A worker co-op can never grow large.</p>
+        <div class="qz-btns"><button type="button" data-pick="myth">Myth</button><button type="button" data-pick="fact">Fact</button></div>
+        <p class="fb" hidden><b></b> Mondragon in Spain employs almost 72,000 people, and CHCA has more than 1,600 workers. Most are small, though: the median U.S. worker co-op has eight employees.</p>
+      </li>
+      <li class="qz" data-answer="fact">
+        <p class="statement">The number of worker co-ops in the U.S. is growing.</p>
+        <div class="qz-btns"><button type="button" data-pick="myth">Myth</button><button type="button" data-pick="fact">Fact</button></div>
+        <p class="fb" hidden><b></b> There were about 1,300 in 2024, up 34 percent since 2020, and the number of co-op employees more than doubled.</p>
+      </li>
+      <li class="qz" data-answer="fact">
+        <p class="statement">At Palante Tech, every worker earns the same hourly rate.</p>
+        <div class="qz-btns"><button type="button" data-pick="myth">Myth</button><button type="button" data-pick="fact">Fact</button></div>
+        <p class="fb" hidden><b></b> Pay is the same whatever your position, and worker-owners share the profits on top of it.</p>
+      </li>
+      <li class="qz" data-answer="myth">
+        <p class="statement">Becoming an owner is always free.</p>
+        <div class="qz-btns"><button type="button" data-pick="myth">Myth</button><button type="button" data-pick="fact">Fact</button></div>
+        <p class="fb" hidden><b></b> At Namaste Solar the buy-in is $5,000 after a one-year candidacy. A zero-interest loan is available.</p>
+      </li>
+    </ol>
+    <div class="quiz-end" id="quiz-end" hidden>
+      <p id="quiz-msg"></p>
+      <button type="button" class="btn" id="quiz-again">Play again</button>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tradeoffs" data-chapter="tradeoffs">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Benefits and feasibility</p>
+      <h2>The honest part</h2>
+      <p class="lede">Worker ownership is a real option for STEM and health graduates. It also has limits, and you should hear them from us.</p>
+    </div>
+
+    <div class="places">
+      <div class="place-card">
+        <h3>Spain, where the model is established</h3>
+        <div class="stats">
+          <div class="stat"><b>43,000+</b><span>social economy organizations</span></div>
+          <div class="stat"><b>~10%</b><span>of Spain's GDP</span></div>
+          <div class="stat"><b>~2.2M</b><span>jobs</span></div>
+          <div class="stat"><b>~72,000</b><span>people at Mondragon alone</span></div>
+        </div>
+      </div>
+      <div class="place-card">
+        <h3>The United States, where it is small and growing</h3>
+        <div class="stats">
+          <div class="stat"><b>~1,300</b><span>worker co-ops in 2024</span></div>
+          <div class="stat"><b>~16,000</b><span>workers</span></div>
+          <div class="stat"><b>8</b><span>employees at the median co-op</span></div>
+          <div class="stat"><b>+34%</b><span>more co-ops since 2020</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sides">
+      <div class="side side--gain">
+        <h3>What you gain</h3>
+        <ul>
+          <li><b>A real voice.</b> Each worker-owner gets one vote on major issues, including direction, wages and new owners.</li>
+          <li><b>Pay equity.</b> Wage gaps are narrower, and owners can receive a share of the profits.</li>
+          <li><b>Job stability.</b> Worker-owners are unlikely to vote to move their own jobs away.</li>
+          <li><b>Built-in training.</b> Namaste covers apprenticeship tuition. CHCA trains for free.</li>
+          <li><b>Meaningful work.</b> Clean energy, healthcare and nonprofit tech offer the impact students said they want.</li>
+        </ul>
+      </div>
+      <div class="side side--cost">
+        <h3>What it costs</h3>
+        <ul>
+          <li><b>Smaller firms.</b> With a median of eight workers, there are fewer openings.</li>
+          <li><b>Harder to raise capital.</b> No outside shareholders means few co-ops in capital-heavy fields like biotech and pharma.</li>
+          <li><b>Buy-in and shared risk.</b> Ownership can cost money, such as Namaste's $5,000, and owners carry the business's risk.</li>
+          <li><b>Slower decisions.</b> Voting on major decisions takes time and discussion.</li>
+          <li><b>Lower top salaries.</b> Co-ops don't match the top pay of large corporations, and business schools rarely teach the model.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="verdict">
+      <b>Our assessment</b>
+      <p>The model fits best in engineering services, renewable energy, IT and care work, the four fields our employers work in. For research-heavy STEM careers, treat it as a later option, or as ideas you can bring into any workplace.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" id="ideas">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">From ETLW 302</p>
+      <h2>Five ideas from class behind the model</h2>
+    </div>
+    <div class="ideas">
+      <details>
+        <summary>Stakeholder theory</summary>
+        <p>In a cooperative, the employees and the shareholders are the same group. People who take on risk to build a business also share in what it earns.</p>
+      </details>
+      <details>
+        <summary>Hierarchy and the concentration of value</summary>
+        <p>Hierarchies tend to concentrate the value a firm creates at the top. Pay caps, equal pay across roles and patronage dividends spread that value across the workforce.</p>
+      </details>
+      <details>
+        <summary>CSR vs. the solidarity economy</summary>
+        <p>CSR is added on top of a traditional model and asks, &ldquo;How can we reduce our negative impact?&rdquo; These organizations build fairness into how they operate and ask, &ldquo;Who is this organization for?&rdquo;</p>
+      </details>
+      <details>
+        <summary>Information asymmetry</summary>
+        <p>Worker-owners vote on financial reports and strategy, so information has to be shared openly. That closes the knowledge gap that layers of hierarchy create between managers and workers.</p>
+      </details>
+      <details>
+        <summary>Skin in the game</summary>
+        <p>Taleb's Silver Rule says, &ldquo;Do not expose others to a downside that you don't share yourself.&rdquo; In a co-op the people who decide and the people who work are the same, so they share the good and the bad outcomes.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="start" data-chapter="start">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Next steps</p>
+      <h2>Four things you can do today</h2>
+      <p class="lede">Tick them off as you go. Your checkmarks stay on this device.</p>
+    </div>
+    <div class="start-grid">
+      <ol class="steps">
+        <li class="step">
+          <input type="checkbox" id="step-jobs">
+          <label for="step-jobs">Browse the USFWC job board</label>
+          <div class="step-body">
+            <p>The U.S. Federation of Worker Cooperatives lists open roles at worker co-ops across the country, plus a member directory.</p>
+            <div class="links"><a href="https://www.usworker.coop/jobs/" target="_blank" rel="noopener">usworker.coop/jobs</a></div>
+          </div>
+        </li>
+        <li class="step">
+          <input type="checkbox" id="step-dawi">
+          <label for="step-dawi">Read up at the Democracy at Work Institute</label>
+          <div class="step-body">
+            <p>Research, tools and training on how worker ownership works.</p>
+            <div class="links"><a href="https://institute.coop/" target="_blank" rel="noopener">institute.coop</a></div>
+          </div>
+        </li>
+        <li class="step">
+          <input type="checkbox" id="step-apply">
+          <label for="step-apply">Apply to one of our four employers</label>
+          <div class="step-body">
+            <p>Each has a careers page or application portal.</p>
+            <div class="links">
+              <a href="https://isthmuseng.com/careers/" target="_blank" rel="noopener">Isthmus</a>
+              <a href="https://www.namastesolar.com/about-us/careers-culture/" target="_blank" rel="noopener">Namaste Solar</a>
+              <a href="https://palantetech.coop" target="_blank" rel="noopener">Palante Tech</a>
+              <a href="https://chcany.org/careers/" target="_blank" rel="noopener">CHCA</a>
+            </div>
+          </div>
+        </li>
+        <li class="step">
+          <input type="checkbox" id="step-ask">
+          <label for="step-ask">Ask every employer the three questions</label>
+          <div class="step-body">
+            <p>Who owns it? Who decides? Where does the surplus go? They work in any interview, co-op or not.</p>
+          </div>
+        </li>
+      </ol>
+      <aside class="share" id="share" aria-labelledby="share-title" hidden>
+        <h3 id="share-title">Take this guide with you</h3>
+        <p>Scan the code with your phone camera, or copy the link.</p>
+        <div class="qr" id="qr-box"></div>
+        <p class="share-url" id="share-url"></p>
+        <button type="button" class="btn btn--gold" id="copy-link">Copy link</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="who">
+      <h3>Own Your Work</h3>
+      <p>The booth guide of Group 5, STEM &amp; Health, at the USD Madrid Alternative Career Fair.</p>
+      <p>Zeid Arekat, Matthew Song, Micah Fasi and Will Crowley. ETLW 302 Business and Society, Professor Emilio Velasco.</p>
+      <div class="booth">
+        <p id="booth-stats">On this device: 0 poll votes, 0 quizzes finished.</p>
+        <button type="button" id="booth-reset">Clear this device's counts</button>
+      </div>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://isthmuseng.com/our-company/" target="_blank" rel="noopener">Isthmus Engineering &amp; Manufacturing: Our Company</a> and <a href="https://isthmuseng.com/careers/" target="_blank" rel="noopener">Careers</a></li>
+        <li><a href="https://smlr.rutgers.edu/sites/default/files/Documents/WTO-Film/We_the_Owners_Namaste_Case_Study_2025.pdf" target="_blank" rel="noopener">Rutgers &ldquo;We the Owners&rdquo; case study: Namaste Solar (2025)</a></li>
+        <li><a href="https://www.namastesolar.com/?p=34504" target="_blank" rel="noopener">Namaste Solar: The Path to an Electrician</a></li>
+        <li>USFWC job board, Palante Technology Cooperative: <a href="https://www.usworker.coop/job/palante-technology-cooperative-remote-9-senior-it-worker" target="_blank" rel="noopener">Senior IT Worker</a> and <a href="https://www.usworker.coop/job/palante-technology-cooperative-brooklyn-ny-9-tech-team-worker/" target="_blank" rel="noopener">Tech Team Worker</a></li>
+        <li><a href="https://chcany.org/careers/" target="_blank" rel="noopener">Cooperative Home Care Associates: Careers</a></li>
+        <li><a href="https://eohub.rutgers.edu/wp-content/uploads/2026/03/2025-STATE-OF-THE-SECTOR-2.pdf" target="_blank" rel="noopener">Democracy at Work Institute and Rutgers: 2025 State of the Sector, U.S. worker cooperatives</a></li>
+        <li>Viajes Tumaini, &ldquo;Working together, owning together&rdquo; (class presentation, November 2026), citing CEPES, REAS Auditor&iacute;a Social Estatal 2024, CCOO (2023) and Mondragon 2025 results</li>
+        <li>Group 5 Deliverable 1: Student Interest Survey (7 responses, USD Madrid)</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function jump(id) {
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  }
+  $$('[data-jump]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); jump(a.getAttribute('data-jump')); });
+  });
+
+  /* three questions */
+  var ANSWERS = {
+    isthmus: { name: 'Isthmus Engineering', own: 'Its workers', decide: 'Worker-members, under the cooperative principles', surplus: 'Back to worker-owners and the business' },
+    namaste: { name: 'Namaste Solar', own: 'Worker co-owners', decide: 'One person, one vote', surplus: 'Patronage dividends based on hours worked' },
+    palante: { name: 'Palante Tech', own: 'Its worker-owners', decide: 'Worker-owners together', surplus: 'Shared among worker-owners on top of equal pay' },
+    chca: { name: 'CHCA', own: 'Employees who buy an equal stake', decide: 'Worker-owners have a voice in decisions', surplus: 'Profit-sharing among worker-owners' }
+  };
+  var orgBtns = $$('.seg [data-org]');
+  orgBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var a = ANSWERS[b.getAttribute('data-org')];
+      orgBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      $$('[data-coop-name]').forEach(function (n) { n.textContent = a.name; });
+      $('#ans-own').textContent = a.own;
+      $('#ans-decide').textContent = a.decide;
+      $('#ans-surplus').textContent = a.surplus;
+    });
+  });
+
+  /* chapter bar: active link, progress, stepping */
+  var chapters = $$('[data-chapter]');
+  var navLinks = $$('.chapters a');
+  var current = 0;
+  function setCurrent(i) {
+    current = i;
+    var id = chapters[i].getAttribute('data-chapter');
+    navLinks.forEach(function (a) {
+      var on = a.getAttribute('data-jump') === id;
+      if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      if (on) {
+        var nav = a.parentNode;
+        var left = a.offsetLeft - nav.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2;
+        nav.scrollLeft = Math.max(0, left);
+      }
+    });
+  }
+  function onScroll() {
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    var y = window.pageYOffset || doc.scrollTop || 0;
+    $('#progress').style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+    var mark = window.innerHeight * 0.35, idx = 0;
+    chapters.forEach(function (c, i) { if (c.getBoundingClientRect().top <= mark) idx = i; });
+    if (idx !== current || !navLinks.some(function (a) { return a.hasAttribute('aria-current'); })) setCurrent(idx);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  function step(d) {
+    var i = Math.max(0, Math.min(chapters.length - 1, current + d));
+    jump(chapters[i].id);
+  }
+  $('#prev-sec').addEventListener('click', function () { step(-1); });
+  $('#next-sec').addEventListener('click', function () { step(1); });
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var t = e.target, tag = t && t.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+
+  /* booth poll */
+  var POLL = [
+    { key: 'balance', label: 'Work-life balance', org: 'Isthmus Engineering', id: 'org-isthmus', why: 'Students who asked for a realistic balance and a good work environment fit Isthmus, where the people who build the machines own the company.' },
+    { key: 'impact', label: 'Making a difference', org: 'Cooperative Home Care Associates', id: 'org-chca', why: 'CHCA trains you for free to care for patients at home, and every employee can buy an equal ownership share.' },
+    { key: 'pay', label: 'Fair pay', org: 'Palante Tech', id: 'org-palante', why: 'Everyone at Palante earns the same hourly rate, $36.50 to $40, and worker-owners share the profits on top.' },
+    { key: 'hands', label: 'Hands-on work', org: 'Namaste Solar', id: 'org-namaste', why: 'Namaste starts installers with paid training in the field and covers the full tuition of an electrician apprenticeship.' },
+    { key: 'ai', label: 'A say over AI at work', org: 'Isthmus Engineering', id: 'org-isthmus', why: 'At Isthmus the owners decide together whether and how new technology is used. Palante’s worker-owners do the same with AI tools.' }
+  ];
+  var votes = store.get('oyw_poll_v1', {});
+  var optBtns = $$('.opt');
+  function totalVotes() { return POLL.reduce(function (s, p) { return s + (votes[p.key] || 0); }, 0); }
+  function renderTally() {
+    var max = Math.max.apply(null, POLL.map(function (p) { return votes[p.key] || 0; }).concat([1]));
+    var ul = $('#tally'); ul.textContent = '';
+    POLL.forEach(function (p) {
+      var n = votes[p.key] || 0;
+      var li = document.createElement('li');
+      var a = document.createElement('span'); a.textContent = p.label;
+      var t = document.createElement('span'); t.className = 't-track';
+      var f = document.createElement('span'); f.className = 't-fill'; f.style.display = 'block'; f.style.width = (n / max * 100) + '%';
+      t.appendChild(f);
+      var c = document.createElement('span'); c.className = 't-n'; c.textContent = n;
+      li.appendChild(a); li.appendChild(t); li.appendChild(c); ul.appendChild(li);
+    });
+    renderBooth();
+  }
+  optBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (optBtns.some(function (x) { return x.getAttribute('aria-pressed') === 'true'; })) return;
+      var p = POLL.filter(function (x) { return x.key === b.getAttribute('data-key'); })[0];
+      b.setAttribute('aria-pressed', 'true');
+      votes[p.key] = (votes[p.key] || 0) + 1;
+      store.set('oyw_poll_v1', votes);
+      $('#match-name').textContent = p.org;
+      $('#match-why').textContent = p.why;
+      $('#match-link').setAttribute('data-target', p.id);
+      $('#match-actions').hidden = false;
+      renderTally();
+    });
+  });
+  $('#vote-again').addEventListener('click', function () {
+    optBtns.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    $('#match-name').textContent = 'Pick an answer above';
+    $('#match-why').textContent = 'Each answer points to the employer that fits it best.';
+    $('#match-actions').hidden = true;
+  });
+  $('#match-link').addEventListener('click', function (e) {
+    e.preventDefault();
+    var id = this.getAttribute('data-target');
+    setFilter('all');
+    var card = document.getElementById(id);
+    if (!card) return;
+    card.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+    card.classList.add('is-match');
+    setTimeout(function () { if (activeMajor === 'all') card.classList.remove('is-match'); }, 3200);
+  });
+
+  /* employer filter */
+  var MAJORS = { eng: 'Mechanical and Electrical Engineering', earth: 'Earth and Ocean Sciences', health: 'Biology and Neuroscience', tech: 'Tech and IT' };
+  var orgs = $$('.org');
+  var majorBtns = $$('[data-major]');
+  var activeMajor = 'all';
+  function setFilter(m) {
+    activeMajor = m;
+    majorBtns.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-major') === m ? 'true' : 'false'); });
+    var names = [];
+    orgs.forEach(function (o) {
+      var hit = m !== 'all' && o.getAttribute('data-majors').split(' ').indexOf(m) > -1;
+      o.classList.toggle('is-match', hit);
+      o.classList.toggle('is-dim', m !== 'all' && !hit);
+      if (hit) names.push(o.getAttribute('data-short'));
+    });
+    $('#filter-status').textContent = m === 'all'
+      ? 'Showing all four. Pick your major to see the best fit.'
+      : names.length + ' of 4 fit ' + MAJORS[m] + ': ' + names.join(' and ') + '.';
+  }
+  majorBtns.forEach(function (b) { b.addEventListener('click', function () { setFilter(b.getAttribute('data-major')); }); });
+
+  /* pay gap */
+  var money = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+  var slider = $('#base-pay');
+  function renderPay() {
+    var base = Number(slider.value);
+    $('#base-out').textContent = money(base);
+    $$('#payrows .payrow').forEach(function (r) {
+      $('.top b', r).textContent = money(base * Number(r.getAttribute('data-v')));
+    });
+  }
+  slider.addEventListener('input', renderPay);
+  renderPay();
+
+  /* quiz */
+  var quiz = store.get('oyw_quiz_v1', { plays: 0, points: 0 });
+  var items = $$('.qz');
+  var answered = 0, score = 0;
+  function renderScore() {
+    $('#score').innerHTML = 'Score <b>' + score + '</b> of ' + items.length + ' · ' + answered + ' answered';
+  }
+  items.forEach(function (li) {
+    $$('button', li).forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (li.hasAttribute('data-done')) return;
+        li.setAttribute('data-done', '1');
+        var right = li.getAttribute('data-answer');
+        var ok = b.getAttribute('data-pick') === right;
+        $$('button', li).forEach(function (x) {
+          x.disabled = true;
+          if (x.getAttribute('data-pick') === right) x.classList.add('is-answer');
+          else if (x === b) x.classList.add('is-wrong');
+        });
+        li.classList.toggle('is-missed', !ok);
+        var fb = $('.fb', li);
+        $('b', fb).textContent = (ok ? 'Correct.' : 'Not quite.') + ' It’s a ' + right + '.';
+        fb.hidden = false;
+        answered++; if (ok) score++;
+        renderScore();
+        if (answered === items.length) finishQuiz();
+      });
+    });
+  });
+  function finishQuiz() {
+    quiz.plays++; quiz.points += score; store.set('oyw_quiz_v1', quiz);
+    var msg = score === items.length ? 'Six out of six. Come tell us at the booth.'
+      : score >= 4 ? score + ' out of 6. Ask us about the ones you missed.'
+      : score + ' out of 6. Most people miss these, and the employers above show why.';
+    $('#quiz-msg').textContent = msg;
+    $('#quiz-end').hidden = false;
+    renderBooth();
+  }
+  $('#quiz-again').addEventListener('click', function () {
+    answered = 0; score = 0;
+    items.forEach(function (li) {
+      li.removeAttribute('data-done'); li.classList.remove('is-missed');
+      $$('button', li).forEach(function (x) { x.disabled = false; x.classList.remove('is-answer', 'is-wrong'); });
+      $('.fb', li).hidden = true;
+    });
+    $('#quiz-end').hidden = true;
+    renderScore();
+    jump('quiz');
+  });
+  renderScore();
+
+  /* next-step checklist */
+  var done = store.get('oyw_steps_v1', {});
+  $$('.step input').forEach(function (cb) {
+    cb.checked = !!done[cb.id];
+    cb.closest('.step').classList.toggle('is-done', cb.checked);
+    cb.addEventListener('change', function () {
+      done[cb.id] = cb.checked; store.set('oyw_steps_v1', done);
+      cb.closest('.step').classList.toggle('is-done', cb.checked);
+    });
+  });
+
+  /* share link */
+  var copyBtn = $('#copy-link');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = $('#share-url').textContent;
+      var fallback = function () {
+        var r = document.createRange(); r.selectNodeContents($('#share-url'));
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        copyBtn.textContent = 'Link selected';
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { copyBtn.textContent = 'Copied'; }, fallback);
+      } else { fallback(); }
+    });
+  }
+
+  /* booth counts on this device */
+  function renderBooth() {
+    var v = totalVotes(), p = quiz.plays || 0;
+    var s = 'On this device: ' + v + (v === 1 ? ' poll vote, ' : ' poll votes, ') + p + (p === 1 ? ' quiz finished' : ' quizzes finished');
+    if (p > 0) s += ', average score ' + (quiz.points / p).toFixed(1) + ' of ' + items.length;
+    $('#booth-stats').textContent = s + '.';
+  }
+  var armed = false, armTimer = null;
+  $('#booth-reset').addEventListener('click', function () {
+    var btn = this;
+    if (!armed) {
+      armed = true; btn.textContent = 'Tap again to clear';
+      armTimer = setTimeout(function () { armed = false; btn.textContent = 'Clear this device’s counts'; }, 4000);
+      return;
+    }
+    clearTimeout(armTimer); armed = false;
+    votes = {}; quiz = { plays: 0, points: 0 };
+    store.set('oyw_poll_v1', votes); store.set('oyw_quiz_v1', quiz);
+    btn.textContent = 'Cleared';
+    setTimeout(function () { btn.textContent = 'Clear this device’s counts'; }, 1500);
+    renderTally();
+  });
+  renderTally();
+})();
+</script>
+<script>
+//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(row * cellSize, col * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+
+</script>
+<script>
+(function () {
+  var box = document.getElementById('share');
+  if (!box || !/^https?:$/.test(location.protocol)) return;
+  var url = location.href.split('#')[0];
+  try {
+    var qr = qrcode(0, 'Q'); qr.addData(url); qr.make();
+    document.getElementById('qr-box').innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+    var svg = document.querySelector('#qr-box svg');
+    if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'QR code for this guide'); }
+    document.getElementById('share-url').textContent = url;
+    box.hidden = false;
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
